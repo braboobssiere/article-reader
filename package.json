@@ -10,7 +10,7 @@
     "test": "node --experimental-strip-types --test lib/*.test.ts"
   },
   "dependencies": {
-    "next": "^16.4.6",
+    "next": "^16.5.1",
     "linkedom": "^0.18.15",
     "zod": "^4.6.7",
     "defuddle": "^0.19.13",
@@ -18,7 +18,7 @@
     "react-dom": "^19.3.1",
     "sanitize-html": "^2.18.2",
     "eta": "^4.6.1",
-    "top-user-agents": "^2.1.149",
+    "top-user-agents": "^2.1.150",
     "@vercel/analytics": "^2.0.1",
     "@vercel/speed-insights": "^2.1.1",
     "ssrf-guard": "^2.2.0"
